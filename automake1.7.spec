@@ -6,10 +6,10 @@
 Summary:	A GNU tool for automatically creating Makefiles
 Name:		automake%{amversion}
 Version:	1.7.9
-Release:	24
+Release:	25
 License:	GPL
 Group:		Development/Other
-URL:		https://sources.redhat.com/automake/
+URL:		https://www.gnu.org/software/automake/
 Source0:	ftp://ftp.gnu.org/gnu/automake/automake-%{version}.tar.bz2
 Source1:	automake1.7.rpmlintrc
 Patch0:		automake-1.7.9-infofiles.patch

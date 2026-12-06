@@ -50,10 +50,10 @@ Autoconf package.
 %prep
 
 %setup -q -n automake-%{version}
-%patch0 -p0 -b .parallel
-%patch1 -p1 -b .autoconf_gettext
-%patch2 -p1 -b .CVE-2009-4029
-%patch3 -p0 -b .CVE-2012-3386
+%patch 0 -p0 -b .parallel
+%patch 1 -p1 -b .autoconf_gettext
+%patch 2 -p1 -b .CVE-2009-4029
+%patch 3 -p0 -b .CVE-2012-3386
 
 
 %build
